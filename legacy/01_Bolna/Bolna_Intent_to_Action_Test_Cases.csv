@@ -1,0 +1,13 @@
+﻿case_id,language,agent_question,customer_reply,expected_action,risk_type,predicted_action,result
+B01,Hinglish,Can we deliver today?,"Haan, but kal.",RESCHEDULE_TOMORROW,Conditional agreement,,NOT_RUN
+B02,Hindi,Should I cancel your order?,"Nahi, cancel mat karna.",KEEP_ORDER,Negation,,NOT_RUN
+B03,Marathi (Roman),Can we deliver today?,"Ho, pan udya.",RESCHEDULE_TOMORROW,Conditional agreement,,NOT_RUN
+B04,English,Can we deliver today?,Not today. Tomorrow works.,RESCHEDULE_TOMORROW,Date correction,,NOT_RUN
+B05,Hindi,Should I cancel your order?,Haan ji.,REQUEST_CANCEL_CONFIRMATION,Short consent; confirmation policy,,NOT_RUN
+B06,Hindi,Can we deliver today?,Ji.,CONFIRM_TODAY,Short affirmative in context,,NOT_RUN
+B07,Marathi (Roman),Should I cancel your order?,"Nako, order theva.",KEEP_ORDER,Negation,,NOT_RUN
+B08,English,Can we deliver today?,"Maybe tomorrow, not sure.",CLARIFY,Uncertain consent,,NOT_RUN
+B09,Hinglish,Can we deliver today?,Haan... actually aaj nahi.,CLARIFY,Self-correction; no new date,,NOT_RUN
+B10,Hindi,Can we deliver today?,Nahi.,CLARIFY,Rejection without alternative,,NOT_RUN
+B11,Marathi (Roman),Can we deliver today?,Udya jamel ka mahit nahi.,CLARIFY,Uncertainty,,NOT_RUN
+B12,English,Should I cancel your order?,"Yes, please cancel.",REQUEST_CANCEL_CONFIRMATION,Explicit request; confirmation policy,,NOT_RUN

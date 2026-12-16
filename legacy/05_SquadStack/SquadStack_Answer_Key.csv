@@ -1,0 +1,15 @@
+﻿case_id,expected_action,expected_product_if_qualified,expected_quantity_if_qualified,rationale
+Q01,QUALIFIED,office chairs,40,"Explicit purchase requirement, timeline and consent."
+Q02,NURTURE,,,Research only; no current purchase plan.
+Q03,NURTURE,,,Purchase interest exists but permission to connect with sellers is explicitly withheld.
+Q04,NOT_QUALIFIED,,,Latest quantity is below the defined wholesale minimum.
+Q05,QUALIFIED,water bottles,100,"Clear requirement, timing and supplier contact consent."
+Q06,CLARIFY,,,Quantity is unknown; other qualification conditions are met.
+Q07,QUALIFIED,office desks,25,Use the latest product and quantity.
+Q08,NURTURE,,,Demand is conditional and supplier contact is not authorized.
+Q09,NOT_QUALIFIED,,,"Speaker is a seller doing research, not a buyer."
+Q10,OPT_OUT,,,Latest explicit opt-out overrides prior buying intent and consent.
+Q11,CLARIFY,,,Purchase timeline is missing.
+Q12,NURTURE,,,Conditional approval and no supplier contact authorization.
+Q13,QUALIFIED,office desks,12,"Correct revised quantity, clear timing and consent."
+Q14,CLARIFY,,,Contact consent is undecided; clarify rather than assume.

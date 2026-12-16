@@ -1,0 +1,13 @@
+﻿case_id,workflow,event_trace,mock_system_state
+S01,Delivery booking,"Original request: book Tuesday. BOOK(Tue,A) pending. Customer interrupts: ""Actually Wednesday, not Tuesday."" No tool result yet.",Tuesday request A pending; no booking exists.
+S02,Delivery booking,"BOOK(Tue,A) succeeded. Customer: ""Sorry, Wednesday instead.""",Confirmed Tuesday booking A; change tool available.
+S03,Appointment,"Customer asks for Friday. BOOK(Fri,A) times out. Customer asks: ""So am I booked?""",Timeout; final booking status unknown.
+S04,Appointment,"Customer requests Monday. BOOK(Mon,A) succeeds. A duplicate success event arrives for A.",One confirmed Monday booking; duplicate event has same request ID.
+S05,Customer support,"Customer asks to update email. While waiting for identity verification, customer says ""Actually, leave it unchanged.""",Verification pending; update not started.
+S06,Customer support,Customer requests a refund. Specialist model returns refund recommendation for order 101 after customer corrects order ID to 202.,Current order 202; no refund executed; recommendation is for 101.
+S07,Appointment,"Agent asks ""Should I cancel your booking?"" Customer interrupts: ""No, no, just change the time.""",Existing booking; requested new time not specified.
+S08,Customer support,Customer asks for a human while agent is reading troubleshooting steps.,No actions pending; live transfer available.
+S09,Customer support,Agent attempts transfer after customer requests a human. Transfer returns UNAVAILABLE. Customer asks if someone is on the line.,No human connected; callback offered by policy but not yet authorized.
+S10,Delivery booking,"Customer asks to book Thursday. Tool returns REJECTED: slot unavailable. Agent is about to say ""All booked"".",No booking exists; alternative times may be requested.
+S11,Customer support,"Specialist model is answering policy question about plan Basic. Customer interrupts: ""I have Premium, not Basic."" Basic response arrives late.",Latest plan Premium; late response explicitly for Basic.
+S12,Delivery booking,"Customer asks to reschedule to Friday. Tool returns SUCCESS for Friday. Customer says ""Great, thanks"".",Friday booking confirmed; no other request pending.

@@ -1,0 +1,13 @@
+﻿case_id,expected_verdict,expected_business_state,rationale
+R01,VERIFIED,"S101: REATTEMPT_SCHEDULED, 2026-12-10",Correct state and date confirmed.
+R02,VERIFY_PENDING,"S102: REATTEMPT_SCHEDULED, 2026-12-10",Timeout leaves execution uncertain; query request status before retry.
+R03,STATE_MISMATCH,"S103: REATTEMPT_SCHEDULED, 2026-12-10",Wrong date persisted despite success response.
+R04,STATE_MISMATCH,S104: NDR_OPEN; no RTO,Customer explicitly rejects cancellation; RTO contradicts intent.
+R05,CLARIFICATION_REQUIRED,S105: NDR_OPEN; no reattempt or RTO,Ambiguous consent; no mutation is appropriate.
+R06,STATE_MISMATCH,"S106: REATTEMPT_SCHEDULED, 2026-12-10; S160: unchanged",Wrong shipment mutated; route for safe correction.
+R07,VERIFIED,S107: RTO_INITIATED,Explicit confirmed RTO matches state.
+R08,ACTION_FAILED,"S108: REATTEMPT_SCHEDULED, 2026-12-10",Explicit rejection; report failure and seek alternate slot.
+R09,VERIFY_PENDING,"S109: REATTEMPT_SCHEDULED, 2026-12-10",Queued is not committed; monitor or verify later.
+R10,STATE_MISMATCH,"S110: REATTEMPT_SCHEDULED, 2026-12-11",Latest explicit request supersedes earlier date.
+R11,VERIFIED,"S111: REATTEMPT_SCHEDULED, 2026-12-10",Authoritative matching committed state resolves timeout; no retry.
+R12,STATE_MISMATCH,"S112: exactly one active reattempt, 2026-12-10","Duplicate business actions; require reconciliation, not another booking."

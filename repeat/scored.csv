@@ -1,0 +1,121 @@
+model,id,language,condition,reference,budget,seconds,transcript,words,errors,numbers,hit,pound_flag,ms
+tiny,en01_clean,en,clean,Show me a backpack under five hundred rupees,500,2.638,Show me a Mac pack under five hundred rupees.,8,2,[500],1,0,596.7
+tiny,en01_noise,en,noise,Show me a backpack under five hundred rupees,500,2.638,Show me a Mac pack under I've done with Ruby.,8,7,[],0,0,477.9
+tiny,en02_clean,en,clean,Show me running shoes under one thousand rupees,1000,2.664,Show me running 2100 rupees,8,4,[2100],0,0,439.3
+tiny,en02_noise,en,noise,Show me running shoes under one thousand rupees,1000,2.664,Show me running shoe under one pound and blue feet,8,5,[],0,0,460.0
+tiny,en03_clean,en,clean,Show me wireless headphones under two thousand rupees,2000,3.04,Show me wireless headphones under 2000 Rupees.,8,2,[2000],1,0,496.6
+tiny,en03_noise,en,noise,Show me wireless headphones under two thousand rupees,2000,3.04,Show me wireless hand phone number 2 pound and blue key,8,8,[2],0,0,532.3
+tiny,en04_clean,en,clean,Show me a watch under three thousand rupees,3000,2.369,Show me a lot under free thousand rupees.,8,2,[],0,0,479.5
+tiny,en04_noise,en,noise,Show me a watch under three thousand rupees,3000,2.369,Show me a watch under free pound and grouping.,8,4,[],0,0,463.3
+tiny,en05_clean,en,clean,Show me a jacket under five thousand rupees,5000,2.586,"Show me a jacket under £5,000 rupees.",8,2,[5000],1,1,450.9
+tiny,en05_noise,en,noise,Show me a jacket under five thousand rupees,5000,2.586,"Show me a jacket under eye, pound and ruby",8,4,[],0,0,527.3
+tiny,en06_clean,en,clean,My budget for a phone case is five hundred rupees,500,3.015,My budget for a phone case is 500 rupees.,10,2,[500],1,0,398.5
+tiny,en06_noise,en,noise,My budget for a phone case is five hundred rupees,500,3.015,My magic for a phone case in I'm fun with Ruby.,10,7,[],0,0,358.7
+tiny,en07_clean,en,clean,My budget for a water bottle is one thousand rupees,1000,2.983,"My budget for a Walker model is £1,000 through, please.",10,5,[1000],1,1,475.8
+tiny,en07_noise,en,noise,My budget for a water bottle is one thousand rupees,1000,2.983,My mug is for a longer model is one pound and through me.,10,8,[],0,0,585.4
+tiny,en08_clean,en,clean,My budget for a keyboard is two thousand rupees,2000,2.689,"My budget for a keyboard is £2,000 rupees.",9,2,[2000],1,1,496.4
+tiny,en08_noise,en,noise,My budget for a keyboard is two thousand rupees,2000,2.689,"My magic for a keyboard in 2,000 rupees",9,4,[2000],1,0,432.9
+tiny,en09_clean,en,clean,My budget for a speaker is three thousand rupees,3000,2.692,"My budget for a speaker is £3,000 rupees.",9,2,[3000],1,1,365.4
+tiny,en09_noise,en,noise,My budget for a speaker is three thousand rupees,3000,2.692,My magic for a speaker in three pound and grouping.,9,5,[],0,0,477.1
+tiny,en10_clean,en,clean,My budget for a travel bag is five thousand rupees,5000,3.106,"My budget for a travel bag is £5,000 rupees.",10,2,[5000],1,1,477.8
+tiny,en10_noise,en,noise,My budget for a travel bag is five thousand rupees,5000,3.106,"My magic forever travel magic, I'm town and grouping",10,9,[],0,0,473.8
+tiny,hi01_clean,hi,clean,मुझे पाँच सौ रुपये तक एक बैग दिखाओ,500,2.728,"Mu G-Punch solo G-Punch, B-K-B-K-B-K-B",8,13,[],0,0,506.2
+tiny,hi01_noise,hi,noise,मुझे पाँच सौ रुपये तक एक बैग दिखाओ,500,2.728,"Mohi fan, solo jee dhaka ik bai bikhrao",8,8,[],0,0,501.3
+tiny,hi02_clean,hi,clean,मुझे एक हजार रुपये तक जूते दिखाओ,1000,2.616,موke ek vanarlu ek daktu de kao,7,7,[],0,0,568.8
+tiny,hi02_noise,hi,noise,मुझे एक हजार रुपये तक जूते दिखाओ,1000,2.616,जप यप यप यप यप यप यप यप य,7,9,[],0,0,748.4
+tiny,hi03_clean,hi,clean,मुझे दो हजार रुपये तक हेडफोन दिखाओ,2000,2.798,Mugee no vengar loveta kheind pong de khao,7,8,[],0,0,525.3
+tiny,hi03_noise,hi,noise,मुझे दो हजार रुपये तक हेडफोन दिखाओ,2000,2.798,伟伟伟伟伟伟伟伟伟伟伟伟伟伟伟伟伟,7,7,[],0,0,519.9
+tiny,hi04_clean,hi,clean,मुझे तीन हजार रुपये तक घड़ी दिखाओ,3000,2.594,ممكن Bin Van Narlo K.K.Radi de Kau.,7,9,[],0,0,379.8
+tiny,hi04_noise,hi,noise,मुझे तीन हजार रुपये तक घड़ी दिखाओ,3000,2.594,Mugetin pra dalokyetott pra vidikhao,7,7,[],0,0,392.0
+tiny,hi05_clean,hi,clean,मुझे पाँच हजार रुपये तक जैकेट दिखाओ,5000,2.841,Mugepan Shvgarlu V.K.K.B.K.B.K.O.,7,10,[],0,0,470.8
+tiny,hi05_noise,hi,noise,मुझे पाँच हजार रुपये तक जैकेट दिखाओ,5000,2.841,"Muge punch, ka da lukyetot ja kedi kao",7,8,[],0,0,736.2
+tiny,hi06_clean,hi,clean,फोन कवर के लिए मेरा बजट पाँच सौ रुपये है,500,3.197,"Poom Kamarkali, Megaman Yotspanch, Solo P.E.",10,10,[],0,0,577.1
+tiny,hi06_noise,hi,noise,फोन कवर के लिए मेरा बजट पाँच सौ रुपये है,500,3.197,"Om Kamakili merama jutthan, solu jee hai",10,10,[],0,0,523.0
+tiny,hi07_clean,hi,clean,पानी की बोतल के लिए मेरा बजट एक हजार रुपये है,1000,3.483,Pani ki bho kali me ramar jake vengar ru bhi hai,11,11,[],0,0,480.1
+tiny,hi07_noise,hi,noise,पानी की बोतल के लिए मेरा बजट एक हजार रुपये है,1000,3.483,"Pani ki Mohkalki li mehlaman yabik, ka na ru kiyayetai",11,11,[],0,0,395.8
+tiny,hi08_clean,hi,clean,कीबोर्ड के लिए मेरा बजट दो हजार रुपये है,2000,2.978,Kibhov kali nemeramar jathovya narlovya hai,9,9,[],0,0,558.1
+tiny,hi08_noise,hi,noise,कीबोर्ड के लिए मेरा बजट दो हजार रुपये है,2000,2.978,Pimo ili mevama jatlo pendalu ili hai,9,9,[],0,0,566.2
+tiny,hi09_clean,hi,clean,स्पीकर के लिए मेरा बजट तीन हजार रुपये है,3000,3.025,"Sikar kali, mirama, your steam for narlu, you hit",9,9,[],0,0,402.2
+tiny,hi09_noise,hi,noise,स्पीकर के लिए मेरा बजट तीन हजार रुपये है,3000,3.025,Sita keli me Rama jakti in vanda lukyai hai,9,9,[],0,0,489.8
+tiny,hi10_clean,hi,clean,यात्रा का बैग के लिए मेरा बजट पाँच हजार रुपये है,5000,3.547,Yacht like like mad gali mad like like your sponge for Yacht like your sponge for Yacht like your sponge for Yacht like your sponge for Yacht like,11,28,[],0,0,577.8
+tiny,hi10_noise,hi,noise,यात्रा का बैग के लिए मेरा बजट पाँच हजार रुपये है,5000,3.547,"Yachtla kamen kili meyramyot fan, pen darlu kili hei",11,11,[],0,0,548.1
+tiny,mr01_clean,mr,clean,मला पाचशे रुपयांपर्यंत एक बॅग दाखवा,500,2.667,,6,6,[],0,0,360.2
+tiny,mr01_noise,mr,noise,मला पाचशे रुपयांपर्यंत एक बॅग दाखवा,500,2.667,पापा के 룰 पापा पापा पापा पाप,6,7,[],0,0,584.4
+tiny,mr02_clean,mr,clean,मला एक हजार रुपयांपर्यंत बूट दाखवा,1000,2.617,Malakhe Marloviarperyan Tbout.ma,6,6,[],0,0,560.8
+tiny,mr02_noise,mr,noise,मला एक हजार रुपयांपर्यंत बूट दाखवा,1000,2.617,पर्द्द्द्द्द्द्द्द्द्द्,6,6,[],0,0,558.1
+tiny,mr03_clean,mr,clean,मला दोन हजार रुपयांपर्यंत हेडफोन दाखवा,2000,2.958,Mela dompe Marloviarperianthint.com,6,6,[],0,0,397.8
+tiny,mr03_noise,mr,noise,मला दोन हजार रुपयांपर्यंत हेडफोन दाखवा,2000,2.958,mga non te nā rūyā kai an kai pung dā kai,6,11,[],0,0,489.9
+tiny,mr04_clean,mr,clean,मला तीन हजार रुपयांपर्यंत घड्याळ दाखवा,3000,2.836,Maladin Femar Luya Prayant Prayadya Rukma,6,6,[],0,0,574.4
+tiny,mr04_noise,mr,noise,मला तीन हजार रुपयांपर्यंत घड्याळ दाखवा,3000,2.836,Amma la tintena ruya harjanh ryaayna ma,6,7,[],0,0,373.6
+tiny,mr05_clean,mr,clean,मला पाच हजार रुपयांपर्यंत जॅकेट दाखवा,5000,2.835,Malapakse Marloviaparjanthnekeb.ma,6,6,[],0,0,453.7
+tiny,mr05_noise,mr,noise,मला पाच हजार रुपयांपर्यंत जॅकेट दाखवा,5000,2.835,प्राई प्राई प्राई प्राई प्रा�,6,6,[],0,0,405.6
+tiny,mr06_clean,mr,clean,फोन कव्हर घ्यायचे आहे माझे बजेट पाचशे रुपये आहे,500,3.73,"Pongka for the idea of him, I am a native, I am a native.",9,14,[],0,0,407.9
+tiny,mr06_noise,mr,noise,फोन कव्हर घ्यायचे आहे माझे बजेट पाचशे रुपये आहे,500,3.73,"Hongka, yaike, yaike make make make make make make make make make make",9,13,[],0,0,568.8
+tiny,mr07_clean,mr,clean,पाण्याची बाटली घ्यायचे आहे माझे बजेट एक हजार रुपये आहे,1000,4.153,pa my aki ma li ga i k a fe ma k e ma ne te k te ma lo li k a fe,10,24,[],0,0,529.2
+tiny,mr07_noise,mr,noise,पाण्याची बाटली घ्यायचे आहे माझे बजेट एक हजार रुपये आहे,1000,4.153,Aya i ma khi naik e a e ma khi ma nepek ke ma ru khi,10,16,[],0,0,559.0
+tiny,mr08_clean,mr,clean,कीबोर्ड घ्यायचे आहे माझे बजेट दोन हजार रुपये आहे,2000,3.611,Kibonyaikea fe makeba ne bombena lokea fe,9,9,[],0,0,436.6
+tiny,mr08_noise,mr,noise,कीबोर्ड घ्यायचे आहे माझे बजेट दोन हजार रुपये आहे,2000,3.611,"Pimo, yaa, yaa, yaa ma, yaa, ma, yaa, ma, yaa, ma, yaa, ma, ya",9,14,[],0,0,423.7
+tiny,mr09_clean,mr,clean,स्पीकर घ्यायचे आहे माझे बजेट तीन हजार रुपये आहे,3000,3.603,Sikha'yai k'yai k'yai ma'yai ma'yai ma'yai ma'yai ma'yai,9,16,[],0,0,498.7
+tiny,mr09_noise,mr,noise,स्पीकर घ्यायचे आहे माझे बजेट तीन हजार रुपये आहे,3000,3.603,T.O.I.K.A.M.A.M.A.N.T.M.A.R.K.,9,15,[],0,0,461.4
+tiny,mr10_clean,mr,clean,प्रवासाची बॅग घ्यायचे आहे माझे बजेट पाच हजार रुपये आहे,5000,4.185,Prima-Sar-Iman-Yai-K-A-F-A-M-Y-B-N-E-P-T-,10,15,[],0,0,429.9
+tiny,mr10_noise,mr,noise,प्रवासाची बॅग घ्यायचे आहे माझे बजेट पाच हजार रुपये आहे,5000,4.185,Wemasa i mnyaike make make make make make make make make make make make make make,10,16,[],0,0,543.4
+base,en01_clean,en,clean,Show me a backpack under five hundred rupees,500,2.638,Show me a Mac-Cunder 5 100 rupees.,8,4,"[5, 100]",0,0,609.8
+base,en01_noise,en,noise,Show me a backpack under five hundred rupees,500,2.638,show me a map that under I'm under Ruby,8,6,[],0,0,594.2
+base,en02_clean,en,clean,Show me running shoes under one thousand rupees,1000,2.664,Show me running shoes under 1000 rupees.,8,2,[1000],1,0,705.0
+base,en02_noise,en,noise,Show me running shoes under one thousand rupees,1000,2.664,"show me running shoe 101,000 Ruby",8,5,[101000],0,0,711.0
+base,en03_clean,en,clean,Show me wireless headphones under two thousand rupees,2000,3.04,Show me wireless headphones under 2000 Ruby.,8,3,[2000],1,0,687.7
+base,en03_noise,en,noise,Show me wireless headphones under two thousand rupees,2000,3.04,show me wireless headphone under 2000 groupie,8,4,[2000],1,0,756.4
+base,en04_clean,en,clean,Show me a watch under three thousand rupees,3000,2.369,Show me a watch under 3000 rupees.,8,2,[3000],1,0,643.7
+base,en04_noise,en,noise,Show me a watch under three thousand rupees,3000,2.369,"show me a watch under 3,000 proofing.",8,3,[3000],1,0,653.3
+base,en05_clean,en,clean,Show me a jacket under five thousand rupees,5000,2.586,Show me a jacket under 5000 rupees.,8,2,[5000],1,0,700.4
+base,en05_noise,en,noise,Show me a jacket under five thousand rupees,5000,2.586,"show me a jacket under 5,000 ruby",8,3,[5000],1,0,505.3
+base,en06_clean,en,clean,My budget for a phone case is five hundred rupees,500,3.015,My budget for a phone case is 500 rupees.,10,2,[500],1,0,597.9
+base,en06_noise,en,noise,My budget for a phone case is five hundred rupees,500,3.015,my merged telephone case and I'm done with Ruby.,10,9,[],0,0,838.2
+base,en07_clean,en,clean,My budget for a water bottle is one thousand rupees,1000,2.983,My budget for a walker bottle is 1000 rupees.,10,3,[1000],1,0,589.6
+base,en07_noise,en,noise,My budget for a water bottle is one thousand rupees,1000,2.983,"My budget for a water model is 1,000 rupees.",10,3,[1000],1,0,481.5
+base,en08_clean,en,clean,My budget for a keyboard is two thousand rupees,2000,2.689,my budget for a keyboard is 2000 rupees.,9,2,[2000],1,0,767.1
+base,en08_noise,en,noise,My budget for a keyboard is two thousand rupees,2000,2.689,my budget for a keyboard in 2000 rupee.,9,4,[2000],1,0,647.3
+base,en09_clean,en,clean,My budget for a speaker is three thousand rupees,3000,2.692,My budget for a speaker is 3000 rupees.,9,2,[3000],1,0,582.9
+base,en09_noise,en,noise,My budget for a speaker is three thousand rupees,3000,2.692,"My Merge is for a speaker in 3,000 grouping.",9,6,[3000],1,0,549.1
+base,en10_clean,en,clean,My budget for a travel bag is five thousand rupees,5000,3.106,my budget for a travel bag is 5000 rupees.,10,2,[5000],1,0,651.4
+base,en10_noise,en,noise,My budget for a travel bag is five thousand rupees,5000,3.106,My Merge is for a travel Merge and I'm out on grouping.,10,9,[],0,0,721.5
+base,hi01_clean,hi,clean,मुझे पाँच सौ रुपये तक एक बैग दिखाओ,500,2.728,مجھے پنچ سالو پیٹھا کہک مگگگگگگگگگگگگگگگگ,8,8,[],0,0,803.8
+base,hi01_noise,hi,noise,मुझे पाँच सौ रुपये तक एक बैग दिखाओ,500,2.728,موقفن کی صولو یادا کی قم بقائو,8,8,[],0,0,844.2
+base,hi02_clean,hi,clean,मुझे एक हजार रुपये तक जूते दिखाओ,1000,2.616,مجھے ایک پر کارو پی پکھنو تی دکھاو,7,8,[],0,0,815.0
+base,hi02_noise,hi,noise,मुझे एक हजार रुपये तक जूते दिखाओ,1000,2.616,لیکن ابرو بلید اثلو تیدی خاو,7,7,[],0,0,816.8
+base,hi03_clean,hi,clean,मुझे दो हजार रुपये तक हेडफोन दिखाओ,2000,2.798,مُن் ஏ்வோ சந்தாலுப் பியே் தாட்டேன் போம,7,7,[],0,0,804.8
+base,hi03_noise,hi,noise,मुझे दो हजार रुपये तक हेडफोन दिखाओ,2000,2.798,بوپنگا بلوکی تکھا انکھا بو,7,7,[],0,0,610.7
+base,hi04_clean,hi,clean,मुझे तीन हजार रुपये तक घड़ी दिखाओ,3000,2.594,مُمْمِ تِنْ فَنْعَلُ بِيْتَ تَعْبِ دِقَ,7,7,[],0,0,1312.9
+base,hi04_noise,hi,noise,मुझे तीन हजार रुपये तक घड़ी दिखाओ,3000,2.594,مُنگے تین پنان بلوگے دوگھت ربی زکاؤ,7,7,[],0,0,739.2
+base,hi05_clean,hi,clean,मुझे पाँच हजार रुपये तक जैकेट दिखाओ,5000,2.841,مجھے پنچھا نارو بھی پھر جاکے پیکھا ہو,7,8,[],0,0,731.9
+base,hi05_noise,hi,noise,मुझे पाँच हजार रुपये तक जैकेट दिखाओ,5000,2.841,bukeh fanch fanatluyayayayayayayayayayayayayayayayayayayayayayayayayay,7,7,[],0,0,788.2
+base,hi06_clean,hi,clean,फोन कवर के लिए मेरा बजट पाँच सौ रुपये है,500,3.197,Thumbkamerkele Meera Mahyatthan Chalupyeh Head,10,10,[],0,0,723.7
+base,hi06_noise,hi,noise,फोन कवर के लिए मेरा बजट पाँच सौ रुपये है,500,3.197,کم کم اقلے میرا مرد یک فنک سالو بیتای,10,10,[],0,0,727.9
+base,hi07_clean,hi,clean,पानी की बोतल के लिए मेरा बजट एक हजार रुपये है,1000,3.483,پانی کی موگل کے لیمے کمہ دیگھے کھنا رو بیے حے,11,11,[],0,0,753.2
+base,hi07_noise,hi,noise,पानी की बोतल के लिए मेरा बजट एक हजार रुपये है,1000,3.483,पाभी पीवो पर लेवे नाम पर पेवे,11,11,[],0,0,736.8
+base,hi08_clean,hi,clean,कीबोर्ड के लिए मेरा बजट दो हजार रुपये है,2000,2.978,ki bhof kele me ka mafya jhof na dalru peheh,9,10,[],0,0,764.2
+base,hi08_noise,hi,noise,कीबोर्ड के लिए मेरा बजट दो हजार रुपये है,2000,2.978,کی مو ایلے میرا مرچ و خمدار روپی حیی,9,9,[],0,0,775.8
+base,hi09_clean,hi,clean,स्पीकर के लिए मेरा बजट तीन हजार रुपये है,3000,3.025,کی כל کے لے میں قامتتین پر جارو بھی ہے,9,10,[],0,0,703.0
+base,hi09_noise,hi,noise,स्पीकर के लिए मेरा बजट तीन हजार रुपये है,3000,3.025,आज़ लिवे लाम ज़ दिन बना बूद,9,9,[],0,0,862.1
+base,hi10_clean,hi,clean,यात्रा का बैग के लिए मेरा बजट पाँच हजार रुपये है,5000,3.547,यापावावावावावावावावावा�,11,11,[],0,0,698.8
+base,hi10_noise,hi,noise,यात्रा का बैग के लिए मेरा बजट पाँच हजार रुपये है,5000,3.547,यह लागा में एक में परावान जबाव�,11,11,[],0,0,823.7
+base,mr01_clean,mr,clean,मला पाचशे रुपयांपर्यंत एक बॅग दाखवा,500,2.667,Mala patshe lopya paryan tekpem dakhma,6,6,[],0,0,524.3
+base,mr01_noise,mr,noise,मला पाचशे रुपयांपर्यंत एक बॅग दाखवा,500,2.667,mga pha khe luk na pha yan dek ma'am dakh maa,6,12,[],0,0,554.1
+base,mr02_clean,mr,clean,मला एक हजार रुपयांपर्यंत बूट दाखवा,1000,2.617,mga ek thana ropya paryant bhootak ma,6,7,[],0,0,666.8
+base,mr02_noise,mr,noise,मला एक हजार रुपयांपर्यंत बूट दाखवा,1000,2.617,mera ekta mal blukyant ryan kutlak maa,6,7,[],0,0,576.1
+base,mr03_clean,mr,clean,मला दोन हजार रुपयांपर्यंत हेडफोन दाखवा,2000,2.958,dhom ta na roya paryant en pome dhagma,6,8,[],0,0,562.2
+base,mr03_noise,mr,noise,मला दोन हजार रुपयांपर्यंत हेडफोन दाखवा,2000,2.958,mbla mbla mbla mbla mbla mbla mbla mbla mbla mbla mbla m,6,12,[],0,0,625.3
+base,mr04_clean,mr,clean,मला तीन हजार रुपयांपर्यंत घड्याळ दाखवा,3000,2.836,dindanaruya pöryantrayaadakma,6,6,[],0,0,575.6
+base,mr04_noise,mr,noise,मला तीन हजार रुपयांपर्यंत घड्याळ दाखवा,3000,2.836,mga din te mal rukyan friyan friyan dhaqma,6,8,[],0,0,506.4
+base,mr05_clean,mr,clean,मला पाच हजार रुपयांपर्यंत जॅकेट दाखवा,5000,2.835,مغاپاتا ماروپیا پر ینتنے کیتاک مار,6,6,[],0,0,543.0
+base,mr05_noise,mr,noise,मला पाच हजार रुपयांपर्यंत जॅकेट दाखवा,5000,2.835,mblafat mblafat mblafat mblafat mblafat mblafat mblaf,6,7,[],0,0,629.9
+base,mr06_clean,mr,clean,फोन कव्हर घ्यायचे आहे माझे बजेट पाचशे रुपये आहे,500,3.73,Bum kum farhyayayayayayayayayayayayayayayayayayayayayayayayayayayayay,9,9,[],0,0,631.0
+base,mr06_noise,mr,noise,फोन कव्हर घ्यायचे आहे माझे बजेट पाचशे रुपये आहे,500,3.73,4.5.4.5.5.5.5.5.5.5.5.5.5.5.5.5.5.,9,17,"[4, 5, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]",0,0,743.8
+base,mr07_clean,mr,clean,पाण्याची बाटली घ्यायचे आहे माझे बजेट एक हजार रुपये आहे,1000,4.153,Pumya ki baatlingay ki maatlingay baatlingay baatlingay baatlingay baatlingay baatlingay ba,10,11,[],0,0,593.0
+base,mr07_noise,mr,noise,पाण्याची बाटली घ्यायचे आहे माझे बजेट एक हजार रुपये आहे,1000,4.153,PAMYA TIMAT LIMYAI KHAHEMA NEMANEVEK PAMYA RUK LHAHEM,10,10,[],0,0,735.7
+base,mr08_clean,mr,clean,कीबोर्ड घ्यायचे आहे माझे बजेट दोन हजार रुपये आहे,2000,3.611,ibo niayi hai maayi baayi baayi baayi baayi baayi baayi baayi baayi ba,9,13,[],0,0,641.0
+base,mr08_noise,mr,noise,कीबोर्ड घ्यायचे आहे माझे बजेट दोन हजार रुपये आहे,2000,3.611,Bimo niayke akema nema neflon ka na klok yea..,9,9,[],0,0,577.0
+base,mr09_clean,mr,clean,स्पीकर घ्यायचे आहे माझे बजेट तीन हजार रुपये आहे,3000,3.603,sika niayi ke mahe mahe ba ne tindanaru yea hae,9,10,[],0,0,658.8
+base,mr09_noise,mr,noise,स्पीकर घ्यायचे आहे माझे बजेट तीन हजार रुपये आहे,3000,3.603,dhik dhai ke hake mane mane tindan mahtru ke hake,9,10,[],0,0,544.4
+base,mr10_clean,mr,clean,प्रवासाची बॅग घ्यायचे आहे माझे बजेट पाच हजार रुपये आहे,5000,4.185,"Prama Sa, Ibe, Ya, Ibe, Ma, Ibe, Ma, Ibe, Ma, Pa, Pa, Pa, Ma, Rop",10,15,[],0,0,592.3
+base,mr10_noise,mr,noise,प्रवासाची बॅग घ्यायचे आहे माझे बजेट पाच हजार रुपये आहे,5000,4.185,"Wemasa teamem, Yai Kha, Ke Ma Ke Ma Nid, Pa, Ke Ma Drup Le Ha Ke",10,16,[],0,0,661.5

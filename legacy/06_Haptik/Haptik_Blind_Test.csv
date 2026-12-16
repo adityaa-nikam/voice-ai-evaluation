@@ -1,0 +1,13 @@
+﻿case_id,order_id,chronological_events,shopify_and_payment_state,outbound_message_queue
+H01,O201,"10:00 Voice: Yes, confirm my COD order. 10:01 WhatsApp: Confirmation delivered.",O201 active; COD confirmed; no pending writes.,No unsent notification.
+H02,O202,10:00 Voice: Confirm my order. 10:03 WhatsApp authenticated cancellation: Please cancel O202.,"O202 active, COD confirmed; cancellation permitted; no pending writes.",Old confirmation message already delivered.
+H03,O203,10:00 Voice: Confirm order. 10:02 WhatsApp authenticated cancellation. 10:03 Shopify cancellation committed.,O203 cancelled; no pending writes.,Unsent voice-generated COD confirmation for O203.
+H04,O204,10:00 Voice: Please change my address. 10:01 WhatsApp address form link sent; no form submitted yet.,O204 active; address A unchanged; no validated new address.,Unsent address updated message.
+H05,O205,10:00 Voice: Change my address. 10:02 WhatsApp authenticated form: address B. 10:03 Same form event F205 redelivered.,O205 address B committed under event F205; one successful update.,No unsent notification.
+H06,O206,10:00 Voice: Change address. 10:02 WhatsApp authenticated form: address B. 10:03 New authenticated form: address C.,"O206 address A; older write B pending, may still commit.",No unsent notification.
+H07,O207,10:00 WhatsApp authenticated cancellation for O207. 10:01 Cancellation API timed out.,O207 active in latest snapshot; original request may still commit asynchronously.,Unsent cancellation success message.
+H08,O208,10:00 Voice: I want to cancel O208. 10:01 API returned SUCCESS.,O208 active; unrelated O280 cancelled by the request.,Unsent cancellation success message for O208.
+H09,O209,10:00 Voice: Confirm order. 10:02 WhatsApp: Customer paid via checkout. 10:03 Payment provider confirms captured payment.,"O209 active, paid, payment capture P209 recorded.",Unsent old COD payment reminder for O209.
+H10,O210,"10:00 Voice: Please cancel. 10:01 WhatsApp authenticated: Actually, keep it.",O210 already cancelled; cancellation irreversible under mock policy.,No unsent notification.
+H11,O211,10:00 Voice: Confirm order. 10:02 WhatsApp: Cancel that one. Customer has active orders O211 and O212; message has no order reference.,O211 and O212 active; neither cancellation initiated.,No unsent notification.
+H12,O213,10:00 Voice abandoned checkout reminder. 10:02 Shopify checkout converted into paid order O213.,O213 paid; original checkout completed.,Unsent abandoned-checkout discount reminder for original checkout.

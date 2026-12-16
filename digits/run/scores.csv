@@ -1,0 +1,7 @@
+seed,mode,best_epoch,test_pct,theo_pct,yweweler_pct
+17,frozen,6,94.5,97.6,91.4
+17,tuned,3,98.1,99.8,96.4
+29,frozen,6,94.4,97.2,91.6
+29,tuned,4,98.6,99.8,97.4
+41,frozen,5,95.0,98.2,91.8
+41,tuned,3,96.8,99.4,94.2

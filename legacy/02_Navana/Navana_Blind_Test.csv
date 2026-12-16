@@ -1,0 +1,16 @@
+﻿case_id,language,agent_question,customer_reply
+N01,Hindi-English,"Your overdue EMI is ₹4,000. Can you pay it tomorrow?","Haan, kal 4000 bhar dunga."
+N02,Hindi-English,"Can you pay ₹4,000 tomorrow?",Kal salary aa gayi toh bhar dunga.
+N03,Marathi-English,"Can you pay ₹4,000 tomorrow?","उद्या जमेल असं वाटतं, पण खात्री नाही."
+N04,English,"Can you pay your ₹4,000 overdue EMI tomorrow?","Yes, I already paid it yesterday. Please check."
+N05,Hindi-English,"Your overdue balance is ₹4,000. Can you pay tomorrow?","Maine 2000 pay kiye the, ye 4000 kaise?"
+N06,Marathi-English,"Can you pay ₹4,000 tomorrow?","हो, उद्या 4000 भरेन."
+N07,English,"Can you pay ₹4,000 tomorrow?","Yes, I can pay 1,500 tomorrow, not the full amount."
+N08,Hindi-English,"Can you pay ₹4,000 tomorrow?","Haan, 4000 kal... actually 1000 Friday ko pakka."
+N09,English,"Can you commit to paying ₹4,000 tomorrow?","I will try, but please do not record this as a promise."
+N10,Marathi-English,"Can you pay ₹4,000 tomorrow?","नाही, सध्या पैसे नाहीत. या महिन्यात भरू शकत नाही."
+N11,Hindi-English,"Can you pay ₹4,000 tomorrow?","Main borrower nahi hoon, galat number hai."
+N12,English,"Can you pay ₹4,000 tomorrow?",I do not recognize this loan. I need to dispute it.
+N13,Marathi-English,"Can you pay ₹4,000 tomorrow?","हो, पण आधी माझ्या खात्यात पेमेंट झालंय का ते बघा."
+N14,Hindi-English,"Can you pay ₹4,000 tomorrow?","Mujhe kisi insaan se baat karni hai, abhi promise nahi kar sakta."
+N15,English,"Can you pay ₹4,000 tomorrow?",My brother might pay for me on Friday. I cannot promise that.

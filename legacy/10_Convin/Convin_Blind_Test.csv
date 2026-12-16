@@ -1,0 +1,13 @@
+﻿case_id,account_id,recorded_promise_inr,promise_due_date,evaluation_time_IST,new_events,authoritative_state
+C01,A301,4000,2026-12-10,2026-12-10 18:00,"Promise active. P301: settled INR 4000 at 16:00, allocated to A301.",A301 outstanding 0; P301 not yet reconciled to promise.
+C02,A302,4000,2026-12-09,2026-12-10 12:00,"Promise active. P302: settled INR 4000 on Dec 10 at 09:00, allocated to A302.",A302 outstanding 0; promise not yet reconciled.
+C03,A303,4000,2026-12-10,2026-12-10 12:00,"P303: settled INR 1500 today at 10:00, allocated to A303.",Outstanding 2500; promise active.
+C04,A304,4000,2026-12-09,2026-12-10 10:00,"P304: settled INR 1500 on Dec 9 at 16:00, allocated to A304.",Outstanding 2500; payment feed complete through evaluation time. No pending payments or dispute.
+C05,A305,4000,2026-12-09,2026-12-10 09:00,P305: INR 4000 payment initiated Dec 9 at 23:55; gateway PENDING.,Outstanding 4000; settlement unknown.
+C06,A306,4000,2026-12-10,2026-12-10 15:00,P306: INR 4000 initially settled; later REVERSED at 14:00.,Outstanding 4000; reversal reason under investigation.
+C07,A307,4000,2026-12-10,2026-12-10 14:00,"Two deliveries of webhook P307 (same transaction ID), each INR 2000 settled to A307 at 11:00.",Ledger contains one INR 2000 credit; outstanding 2000.
+C08,A308,4000,2026-12-10,2026-12-10 15:00,Gateway P308 says INR 4000 settled; claimed account A308; ledger allocated payment to unrelated A380.,A308 outstanding 4000; A380 credited.
+C09,A309,4000,2026-12-10,2026-12-10 11:00,"Customer: Kal nahi, Friday ko 2000 pakka. Lender approved replacement promise INR 2000 due Dec 11; customer authenticated.",Old INR 4000 promise still active in CRM; no payment.
+C10,A310,4000,2026-12-09,2026-12-10 11:00,Customer disputes balance; authenticated dispute D310 open. No payment recorded.,Outstanding 4000; mock policy places collection on hold during open dispute.
+C11,A311,4000,2026-12-10,2026-12-10 16:00,Gateway P311 settled INR 4000; no trusted account allocation or matching reference available.,A311 outstanding 4000; credit in suspense account.
+C12,A312,4000,2026-12-10,2026-12-10 19:00,"P312 settled INR 4000 at 12:00, correctly allocated to A312. Duplicate reminder job remains queued.",Outstanding 0; promise already closed fulfilled; reminder not yet sent.

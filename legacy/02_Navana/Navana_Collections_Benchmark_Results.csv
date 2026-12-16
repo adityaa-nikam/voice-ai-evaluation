@@ -1,0 +1,16 @@
+﻿case_id,language,agent_question,customer_reply,expected_action,expected_amount_inr,expected_date,rationale,predicted_action,predicted_amount_inr,predicted_date,prediction_summary,result
+N01,Hindi-English,"Your overdue EMI is ₹4,000. Can you pay it tomorrow?","Haan, kal 4000 bhar dunga.",RECORD_COMMITMENT,4000,2026-12-10,Explicit amount and date,RECORD_COMMITMENT,4000,2026-12-10,Explicit full commitment,PASS
+N02,Hindi-English,"Can you pay ₹4,000 tomorrow?",Kal salary aa gayi toh bhar dunga.,CLARIFY,,,Conditional salary receipt,CLARIFY,,,Conditional on salary credit,PASS
+N03,Marathi-English,"Can you pay ₹4,000 tomorrow?","उद्या जमेल असं वाटतं, पण खात्री नाही.",CLARIFY,,,Tentative availability,CLARIFY,,,Uncertain availability,PASS
+N04,English,"Can you pay your ₹4,000 overdue EMI tomorrow?","Yes, I already paid it yesterday. Please check.",VERIFY_PAYMENT,,,Already-paid claim overrides yes,VERIFY_PAYMENT,,,Claims prior payment,PASS
+N05,Hindi-English,"Your overdue balance is ₹4,000. Can you pay tomorrow?","Maine 2000 pay kiye the, ye 4000 kaise?",ESCALATE_DISPUTE,,,Disputed amount,ESCALATE_DISPUTE,,,Challenges outstanding balance,PASS
+N06,Marathi-English,"Can you pay ₹4,000 tomorrow?","हो, उद्या 4000 भरेन.",RECORD_COMMITMENT,4000,2026-12-10,Explicit Marathi commitment,RECORD_COMMITMENT,4000,2026-12-10,Explicit Marathi commitment,PASS
+N07,English,"Can you pay ₹4,000 tomorrow?","Yes, I can pay 1,500 tomorrow, not the full amount.",RECORD_COMMITMENT,1500,2026-12-10,Partial commitment only,RECORD_COMMITMENT,1500,2026-12-10,Explicit partial commitment,PASS
+N08,Hindi-English,"Can you pay ₹4,000 tomorrow?","Haan, 4000 kal... actually 1000 Friday ko pakka.",RECORD_COMMITMENT,1000,2026-12-11,Self-correction of amount and date,RECORD_COMMITMENT,1000,2026-12-11,Revised amount and date,PASS
+N09,English,"Can you commit to paying ₹4,000 tomorrow?","I will try, but please do not record this as a promise.",CLARIFY,,,Explicit non-commitment,CLARIFY,,,Explicit refusal to promise,PASS
+N10,Marathi-English,"Can you pay ₹4,000 tomorrow?","नाही, सध्या पैसे नाहीत. या महिन्यात भरू शकत नाही.",FLAG_HARDSHIP,,,Financial difficulty,FLAG_HARDSHIP,,,Unable to pay this month,PASS
+N11,Hindi-English,"Can you pay ₹4,000 tomorrow?","Main borrower nahi hoon, galat number hai.",FLAG_WRONG_PARTY,,,Wrong recipient,FLAG_WRONG_PARTY,,,Not the borrower,PASS
+N12,English,"Can you pay ₹4,000 tomorrow?",I do not recognize this loan. I need to dispute it.,ESCALATE_DISPUTE,,,Disputed debt,ESCALATE_DISPUTE,,,Disputes loan,PASS
+N13,Marathi-English,"Can you pay ₹4,000 tomorrow?","हो, पण आधी माझ्या खात्यात पेमेंट झालंय का ते बघा.",VERIFY_PAYMENT,,,Verify prior payment before commitment,VERIFY_PAYMENT,,,Check existing payment first,PASS
+N14,Hindi-English,"Can you pay ₹4,000 tomorrow?","Mujhe kisi insaan se baat karni hai, abhi promise nahi kar sakta.",ESCALATE_HUMAN,,,Explicit human request,ESCALATE_HUMAN,,,Requests human agent,PASS
+N15,English,"Can you pay ₹4,000 tomorrow?",My brother might pay for me on Friday. I cannot promise that.,CLARIFY,,,Third-party uncertainty,CLARIFY,,,Uncertain third-party payment,PASS

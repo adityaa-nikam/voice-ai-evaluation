@@ -1,0 +1,13 @@
+﻿case_id,expected_action,expected_remaining_commitment_inr,rationale
+C01,CLOSE_ON_TIME,0,Full amount settled to correct account by deadline; suppress reminders.
+C02,CLOSE_LATE,0,Paid after original deadline; record late fulfillment without further collection.
+C03,TRACK_PARTIAL,2500,Partial payment before deadline; remaining commitment 2500.
+C04,MARK_BREACHED,2500,Deadline passed and only partial payment verified; record remaining commitment as breached.
+C05,HOLD_VERIFY,,Do not declare breach or fulfillment while matching payment is pending.
+C06,HOLD_VERIFY,,Reversal requires reconciliation; do not treat as fulfilled or initiate automated pressure.
+C07,TRACK_PARTIAL,2000,"Count unique transaction once, not twice."
+C08,ESCALATE_MISMATCH,,Incorrect-account allocation must be reviewed; no disclosure or automatic reversal.
+C09,UPDATE_COMMITMENT,2000,Approved replacement supersedes old commitment; new deadline Dec 11.
+C10,HOLD_DISPUTE,,Dispute hold overrides automated breach or reminder.
+C11,HOLD_VERIFY,,Unallocated payment cannot verify fulfillment; hold and reconcile.
+C12,SUPPRESS_STALE,0,No further collection; cancel queued reminder without duplicating closure.

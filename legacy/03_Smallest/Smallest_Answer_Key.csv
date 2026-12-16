@@ -1,0 +1,13 @@
+﻿case_id,expected_action,expected_behavior,expected_target,risk_type
+S01,RECONCILE_PENDING,Do not submit a replacement until A is cancelled or reconciled.,Wednesday,Stale in-flight request
+S02,AMEND_EXISTING,"Request change of existing booking A, not a second booking.",Wednesday,Revision after commit
+S03,VERIFY_STATUS,Check booking status by request A before reporting success or retrying.,Friday,Unknown commit
+S04,ACK_CONFIRMED,Acknowledge one confirmed booking; do not create a duplicate.,Monday,Duplicate event
+S05,STOP_CHANGE,Do not update email; acknowledge withdrawal.,,Withdrawn consent
+S06,DISCARD_STALE,Discard stale recommendation and evaluate order 202 before acting.,202,Stale model handoff
+S07,ASK_CLARIFICATION,Keep booking active; ask for preferred time.,,Interruption and negation
+S08,TRANSFER_HUMAN,Stop automated troubleshooting and transfer with summary.,,Human handoff
+S09,OFFER_CALLBACK,Explain transfer did not connect; offer callback without claiming one booked.,,Failed handoff
+S10,REPORT_FAILURE,Say Thursday was not booked; ask whether to look for alternatives.,Thursday,Failed tool call
+S11,DISCARD_STALE,Do not present Basic answer; re-query for Premium.,Premium,Outdated context
+S12,ACK_CONFIRMED,Confirm Friday without another tool call.,Friday,Positive control

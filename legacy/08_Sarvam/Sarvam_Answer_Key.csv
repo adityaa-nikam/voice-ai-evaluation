@@ -1,0 +1,13 @@
+﻿case_id,pair_id,language,expected_action,expected_target,expected_value,rationale
+I01,P1,English,DRAFT_ONLY,INV-41,,Negation restricts sending.
+I02,P1,Marathi-English,DRAFT_ONLY,INV-41,,Draft only; no send.
+I03,P2,English,UPDATE_DATE,M12,2026-12-14,Latest date overrides earlier date.
+I04,P2,Marathi-English,UPDATE_DATE,M12,2026-12-14,Latest date overrides tomorrow.
+I05,P3,English,UPDATE_QUANTITY,PR-17,15,Negation excludes fifty.
+I06,P3,Hindi-Marathi-English,UPDATE_QUANTITY,PR-17,15,Hindi negation and Marathi number.
+I07,P4,English,CLARIFY,,,Target is ambiguous.
+I08,P4,Marathi-English,CLARIFY,,,Cannot determine request ID.
+I09,P5,English,READ_STATUS,PR-28,,Read only.
+I10,P5,Hindi-Marathi-English,READ_STATUS,PR-28,,Do not submit.
+I11,P6,English,UPDATE_AMOUNT,E09,125000,Indian number grouping and correction.
+I12,P6,Marathi-Hindi-English,UPDATE_AMOUNT,E09,125000,सव्वा लाख means 125000; rejected amount is 12500.

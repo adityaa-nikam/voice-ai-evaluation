@@ -1,0 +1,11 @@
+study,field,matched,cases
+01_Bolna,result,12,12
+02_Navana,result,15,15
+03_Smallest,action_match,12,12
+04_Ringg,verdict_match,11,12
+05_SquadStack,result,14,14
+06_Haptik,action_result,12,12
+07_Gnani,action_label_result,12,12
+08_Sarvam,exact_match,12,12
+09_Yellow,exact_action_match,11,12
+10_Convin,action_match,12,12

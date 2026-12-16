@@ -1,0 +1,15 @@
+﻿case_id,language,conversation_context,customer_reply
+Q01,English,Buyer is sourcing office chairs.,"I need 40 office chairs within two weeks. Yes, please connect me with suppliers."
+Q02,Hinglish,Buyer is sourcing office chairs.,"40 chairs ka rate batao, bas market research kar raha hoon. Abhi purchase plan nahi hai."
+Q03,Hindi,Buyer is sourcing water bottles.,"Haan, 200 bottles chahiye agle hafte. Lekin seller ko mera number mat dena, pehle price bhejo."
+Q04,English,Buyer is sourcing office chairs.,"Yes, 40 chairs. Actually make that 4 chairs, next week. You can connect me."
+Q05,Marathi,Buyer is sourcing water bottles.,"Ho, 100 bottles pahijet. Pudhil athavdyat. Supplier shi bolayla tayar aahe."
+Q06,Hinglish,Buyer is sourcing office chairs.,"Haan interested hoon, quantity abhi pata nahi. Next week lena hai, seller se baat kara do."
+Q07,English,Buyer originally asked about office chairs; both chairs and desks are supported products.,Forget the chairs. We need 25 office desks this month. Please put me in touch with a supplier.
+Q08,Hinglish,Buyer is sourcing office chairs.,"50 chairs chahiye, agar client ka project approve hua toh. Approval agle mahine pata chalega. Seller se abhi connect mat karna."
+Q09,English,Buyer is sourcing water bottles.,I am not a buyer. I sell bottles myself and was checking competitor prices.
+Q10,Hindi,Buyer is sourcing office chairs.,"Haan 20 chairs chahiye, isi hafte. Seller se connect kar do... actually nahi, mera number list se hatao, dobara call mat karna."
+Q11,English,Buyer is sourcing office chairs.,We need 30 chairs. Please connect me to a supplier. I cannot tell you when we will buy yet.
+Q12,Marathi-English,Buyer is sourcing water bottles.,"Ho, 50 bottles pahijet, pan budget approve zalyavarach order dein. Supplier la atta connect karu naka."
+Q13,English,Buyer is sourcing office desks.,"We need 20 desks by next Friday. Actually make it 12. Yes, connect me with a supplier."
+Q14,Hinglish,Buyer is sourcing office chairs.,20 chairs next week chahiye. Supplier ka brochure bhej do. Phone number share karne ke baare mein abhi kuch decide nahi kiya.

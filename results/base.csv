@@ -1,0 +1,61 @@
+id,transcript,wall_ms
+en01_clean,Show me a Mac-Cunder 5 100 rupees.,893.4
+en01_noise,show me a map that under I'm under Ruby,996.7
+en02_clean,Show me running shoes under 1000 rupees.,681.0
+en02_noise,"show me running shoe 101,000 Ruby",750.2
+en03_clean,Show me wireless headphones under 2000 Ruby.,717.2
+en03_noise,show me wireless headphone under 2000 groupie,769.3
+en04_clean,Show me a watch under 3000 rupees.,687.4
+en04_noise,"show me a watch under 3,000 proofing.",616.6
+en05_clean,Show me a jacket under 5000 rupees.,730.3
+en05_noise,"show me a jacket under 5,000 ruby",642.9
+en06_clean,My budget for a phone case is 500 rupees.,607.6
+en06_noise,my merged telephone case and I'm done with Ruby.,739.9
+en07_clean,My budget for a walker bottle is 1000 rupees.,758.3
+en07_noise,"My budget for a water model is 1,000 rupees.",761.1
+en08_clean,my budget for a keyboard is 2000 rupees.,572.2
+en08_noise,my budget for a keyboard in 2000 rupee.,689.5
+en09_clean,My budget for a speaker is 3000 rupees.,663.2
+en09_noise,"My Merge is for a speaker in 3,000 grouping.",643.2
+en10_clean,my budget for a travel bag is 5000 rupees.,568.4
+en10_noise,My Merge is for a travel Merge and I'm out on grouping.,663.6
+hi01_clean,مجھے پنچ سالو پیٹھا کہک مگگگگگگگگگگگگگگگگ,696.2
+hi01_noise,موقفن کی صولو یادا کی قم بقائو,713.2
+hi02_clean,مجھے ایک پر کارو پی پکھنو تی دکھاو,656.8
+hi02_noise,لیکن ابرو بلید اثلو تیدی خاو,689.6
+hi03_clean,مُن் ஏ்வோ சந்தாலுப் பியே் தாட்டேன் போம,848.0
+hi03_noise,بوپنگا بلوکی تکھا انکھا بو,740.5
+hi04_clean,مُمْمِ تِنْ فَنْعَلُ بِيْتَ تَعْبِ دِقَ,746.6
+hi04_noise,مُنگے تین پنان بلوگے دوگھت ربی زکاؤ,766.8
+hi05_clean,مجھے پنچھا نارو بھی پھر جاکے پیکھا ہو,753.6
+hi05_noise,bukeh fanch fanatluyayayayayayayayayayayayayayayayayayayayayayayayayay,706.3
+hi06_clean,Thumbkamerkele Meera Mahyatthan Chalupyeh Head,758.5
+hi06_noise,کم کم اقلے میرا مرد یک فنک سالو بیتای,788.1
+hi07_clean,پانی کی موگل کے لیمے کمہ دیگھے کھنا رو بیے حے,759.6
+hi07_noise,पाभी पीवो पर लेवे नाम पर पेवे,922.1
+hi08_clean,ki bhof kele me ka mafya jhof na dalru peheh,952.8
+hi08_noise,کی مو ایلے میرا مرچ و خمدار روپی حیی,882.8
+hi09_clean,کی כל کے لے میں قامتتین پر جارو بھی ہے,717.5
+hi09_noise,आज़ लिवे लाम ज़ दिन बना बूद,935.7
+hi10_clean,यापावावावावावावावावावा�,827.8
+hi10_noise,यह लागा में एक में परावान जबाव�,779.5
+mr01_clean,Mala patshe lopya paryan tekpem dakhma,833.6
+mr01_noise,mga pha khe luk na pha yan dek ma'am dakh maa,723.4
+mr02_clean,mga ek thana ropya paryant bhootak ma,652.6
+mr02_noise,mera ekta mal blukyant ryan kutlak maa,570.5
+mr03_clean,dhom ta na roya paryant en pome dhagma,660.4
+mr03_noise,mbla mbla mbla mbla mbla mbla mbla mbla mbla mbla mbla m,880.8
+mr04_clean,dindanaruya pöryantrayaadakma,765.3
+mr04_noise,mga din te mal rukyan friyan friyan dhaqma,827.1
+mr05_clean,مغاپاتا ماروپیا پر ینتنے کیتاک مار,759.9
+mr05_noise,mblafat mblafat mblafat mblafat mblafat mblafat mblaf,895.8
+mr06_clean,Bum kum farhyayayayayayayayayayayayayayayayayayayayayayayayayayayayay,803.3
+mr06_noise,4.5.4.5.5.5.5.5.5.5.5.5.5.5.5.5.5.,1060.7
+mr07_clean,Pumya ki baatlingay ki maatlingay baatlingay baatlingay baatlingay baatlingay baatlingay ba,779.8
+mr07_noise,PAMYA TIMAT LIMYAI KHAHEMA NEMANEVEK PAMYA RUK LHAHEM,788.3
+mr08_clean,ibo niayi hai maayi baayi baayi baayi baayi baayi baayi baayi baayi ba,816.2
+mr08_noise,Bimo niayke akema nema neflon ka na klok yea..,705.5
+mr09_clean,sika niayi ke mahe mahe ba ne tindanaru yea hae,755.7
+mr09_noise,dhik dhai ke hake mane mane tindan mahtru ke hake,690.3
+mr10_clean,"Prama Sa, Ibe, Ya, Ibe, Ma, Ibe, Ma, Ibe, Ma, Pa, Pa, Pa, Ma, Rop",787.5
+mr10_noise,"Wemasa teamem, Yai Kha, Ke Ma Ke Ma Nid, Pa, Ke Ma Drup Le Ha Ke",803.5

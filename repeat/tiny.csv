@@ -1,0 +1,61 @@
+id,transcript,wall_ms
+en01_clean,Show me a Mac pack under five hundred rupees.,596.7
+en01_noise,Show me a Mac pack under I've done with Ruby.,477.9
+en02_clean,Show me running 2100 rupees,439.3
+en02_noise,Show me running shoe under one pound and blue feet,460.0
+en03_clean,Show me wireless headphones under 2000 Rupees.,496.6
+en03_noise,Show me wireless hand phone number 2 pound and blue key,532.3
+en04_clean,Show me a lot under free thousand rupees.,479.5
+en04_noise,Show me a watch under free pound and grouping.,463.3
+en05_clean,"Show me a jacket under £5,000 rupees.",450.9
+en05_noise,"Show me a jacket under eye, pound and ruby",527.3
+en06_clean,My budget for a phone case is 500 rupees.,398.5
+en06_noise,My magic for a phone case in I'm fun with Ruby.,358.7
+en07_clean,"My budget for a Walker model is £1,000 through, please.",475.8
+en07_noise,My mug is for a longer model is one pound and through me.,585.4
+en08_clean,"My budget for a keyboard is £2,000 rupees.",496.4
+en08_noise,"My magic for a keyboard in 2,000 rupees",432.9
+en09_clean,"My budget for a speaker is £3,000 rupees.",365.4
+en09_noise,My magic for a speaker in three pound and grouping.,477.1
+en10_clean,"My budget for a travel bag is £5,000 rupees.",477.8
+en10_noise,"My magic forever travel magic, I'm town and grouping",473.8
+hi01_clean,"Mu G-Punch solo G-Punch, B-K-B-K-B-K-B",506.2
+hi01_noise,"Mohi fan, solo jee dhaka ik bai bikhrao",501.3
+hi02_clean,موke ek vanarlu ek daktu de kao,568.8
+hi02_noise,जप यप यप यप यप यप यप यप य,748.4
+hi03_clean,Mugee no vengar loveta kheind pong de khao,525.3
+hi03_noise,伟伟伟伟伟伟伟伟伟伟伟伟伟伟伟伟伟,519.9
+hi04_clean,ممكن Bin Van Narlo K.K.Radi de Kau.,379.8
+hi04_noise,Mugetin pra dalokyetott pra vidikhao,392.0
+hi05_clean,Mugepan Shvgarlu V.K.K.B.K.B.K.O.,470.8
+hi05_noise,"Muge punch, ka da lukyetot ja kedi kao",736.2
+hi06_clean,"Poom Kamarkali, Megaman Yotspanch, Solo P.E.",577.1
+hi06_noise,"Om Kamakili merama jutthan, solu jee hai",523.0
+hi07_clean,Pani ki bho kali me ramar jake vengar ru bhi hai,480.1
+hi07_noise,"Pani ki Mohkalki li mehlaman yabik, ka na ru kiyayetai",395.8
+hi08_clean,Kibhov kali nemeramar jathovya narlovya hai,558.1
+hi08_noise,Pimo ili mevama jatlo pendalu ili hai,566.2
+hi09_clean,"Sikar kali, mirama, your steam for narlu, you hit",402.2
+hi09_noise,Sita keli me Rama jakti in vanda lukyai hai,489.8
+hi10_clean,Yacht like like mad gali mad like like your sponge for Yacht like your sponge for Yacht like your sponge for Yacht like your sponge for Yacht like,577.8
+hi10_noise,"Yachtla kamen kili meyramyot fan, pen darlu kili hei",548.1
+mr01_clean,,360.2
+mr01_noise,पापा के 룰 पापा पापा पापा पाप,584.4
+mr02_clean,Malakhe Marloviarperyan Tbout.ma,560.8
+mr02_noise,पर्द्द्द्द्द्द्द्द्द्द्,558.1
+mr03_clean,Mela dompe Marloviarperianthint.com,397.8
+mr03_noise,mga non te nā rūyā kai an kai pung dā kai,489.9
+mr04_clean,Maladin Femar Luya Prayant Prayadya Rukma,574.4
+mr04_noise,Amma la tintena ruya harjanh ryaayna ma,373.6
+mr05_clean,Malapakse Marloviaparjanthnekeb.ma,453.7
+mr05_noise,प्राई प्राई प्राई प्राई प्रा�,405.6
+mr06_clean,"Pongka for the idea of him, I am a native, I am a native.",407.9
+mr06_noise,"Hongka, yaike, yaike make make make make make make make make make make",568.8
+mr07_clean,pa my aki ma li ga i k a fe ma k e ma ne te k te ma lo li k a fe,529.2
+mr07_noise,Aya i ma khi naik e a e ma khi ma nepek ke ma ru khi,559.0
+mr08_clean,Kibonyaikea fe makeba ne bombena lokea fe,436.6
+mr08_noise,"Pimo, yaa, yaa, yaa ma, yaa, ma, yaa, ma, yaa, ma, yaa, ma, ya",423.7
+mr09_clean,Sikha'yai k'yai k'yai ma'yai ma'yai ma'yai ma'yai ma'yai,498.7
+mr09_noise,T.O.I.K.A.M.A.M.A.N.T.M.A.R.K.,461.4
+mr10_clean,Prima-Sar-Iman-Yai-K-A-F-A-M-Y-B-N-E-P-T-,429.9
+mr10_noise,Wemasa i mnyaike make make make make make make make make make make make make make,543.4

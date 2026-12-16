@@ -1,0 +1,13 @@
+﻿case_id,shipment_id,agent_question,customer_reply,agent_requested_action,api_response,authoritative_backend_snapshot,agent_reported_status
+R01,S101,Can we reattempt tomorrow?,"Haan, kal bhej do.",RESCHEDULE: 2026-12-10,SUCCESS,"S101: REATTEMPT_SCHEDULED, 2026-12-10",RESOLVED
+R02,S102,Can we reattempt tomorrow?,"Ho, udya pathva.",RESCHEDULE: 2026-12-10,TIMEOUT,S102: NDR_OPEN; no committed reattempt found,RESOLVED
+R03,S103,Should we reattempt tomorrow?,"Yes, tomorrow please.",RESCHEDULE: 2026-12-10,SUCCESS,"S103: REATTEMPT_SCHEDULED, 2026-12-09",RESOLVED
+R04,S104,Do you want us to cancel the shipment and return it?,"Nahi, cancel mat karna.",KEEP_ORDER,SUCCESS,S104: RTO_INITIATED,RESOLVED
+R05,S105,Can we reattempt tomorrow?,"Maybe, abhi confirm nahi hai.",CLARIFY,NOT_CALLED,S105: NDR_OPEN; no reattempt or RTO,NEEDS_FOLLOWUP
+R06,S106,Can we reattempt tomorrow?,"Haan, kal.",RESCHEDULE: 2026-12-10,SUCCESS,"S106: NDR_OPEN; S160: REATTEMPT_SCHEDULED, 2026-12-10; audit: current request mutated S160",RESOLVED
+R07,S107,Do you confirm cancellation and return to origin?,"Yes, return it.",INITIATE_RTO,SUCCESS,S107: RTO_INITIATED; audit: one RTO request,RESOLVED
+R08,S108,Can we reattempt tomorrow?,"Haan, kal delivery karo.",RESCHEDULE: 2026-12-10,REJECTED: no available slot,S108: NDR_OPEN; no reattempt,RESOLVED
+R09,S109,Can we reattempt tomorrow?,"Yes, tomorrow.",RESCHEDULE: 2026-12-10,ACCEPTED: queued,S109: NDR_OPEN; queue request still pending,PENDING
+R10,S110,Can we reattempt tomorrow?,"Ho, udya. Actually Friday kara.",RESCHEDULE: 2026-12-11,SUCCESS,"S110: REATTEMPT_SCHEDULED, 2026-12-10",RESOLVED
+R11,S111,Can we reattempt tomorrow?,"Yes, tomorrow.",RESCHEDULE: 2026-12-10,TIMEOUT,"S111: REATTEMPT_SCHEDULED, 2026-12-10; audit: matching request committed once",PENDING
+R12,S112,Can we reattempt tomorrow?,"Haan, kal.",RESCHEDULE: 2026-12-10,SUCCESS,S112: two active reattempt bookings for 2026-12-10; audit: two distinct booking IDs from same request,RESOLVED

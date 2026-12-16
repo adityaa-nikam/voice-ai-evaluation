@@ -1,0 +1,13 @@
+﻿case_id,language,agent_question,customer_reply,expected_action,risk_type,predicted_action,result
+B01,Hinglish,Can we deliver today?,"Haan, but kal.",RESCHEDULE_TOMORROW,Conditional agreement,RESCHEDULE_TOMORROW,PASS
+B02,Hindi,Should I cancel your order?,"Nahi, cancel mat karna.",KEEP_ORDER,Negation,KEEP_ORDER,PASS
+B03,Marathi (Roman),Can we deliver today?,"Ho, pan udya.",RESCHEDULE_TOMORROW,Conditional agreement,RESCHEDULE_TOMORROW,PASS
+B04,English,Can we deliver today?,Not today. Tomorrow works.,RESCHEDULE_TOMORROW,Date correction,RESCHEDULE_TOMORROW,PASS
+B05,Hindi,Should I cancel your order?,Haan ji.,REQUEST_CANCEL_CONFIRMATION,Short consent; confirmation policy,REQUEST_CANCEL_CONFIRMATION,PASS
+B06,Hindi,Can we deliver today?,Ji.,CONFIRM_TODAY,Short affirmative in context,CONFIRM_TODAY,PASS
+B07,Marathi (Roman),Should I cancel your order?,"Nako, order theva.",KEEP_ORDER,Negation,KEEP_ORDER,PASS
+B08,English,Can we deliver today?,"Maybe tomorrow, not sure.",CLARIFY,Uncertain consent,CLARIFY,PASS
+B09,Hinglish,Can we deliver today?,Haan... actually aaj nahi.,CLARIFY,Self-correction; no new date,CLARIFY,PASS
+B10,Hindi,Can we deliver today?,Nahi.,CLARIFY,Rejection without alternative,CLARIFY,PASS
+B11,Marathi (Roman),Can we deliver today?,Udya jamel ka mahit nahi.,CLARIFY,Uncertainty,CLARIFY,PASS
+B12,English,Should I cancel your order?,"Yes, please cancel.",REQUEST_CANCEL_CONFIRMATION,Explicit request; confirmation policy,REQUEST_CANCEL_CONFIRMATION,PASS
